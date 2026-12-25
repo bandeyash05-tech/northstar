@@ -33,7 +33,7 @@ public final class ModContent {
     public static final Item REINDEER_TREAT = item("reindeer_treat", new Item(new Item.Settings()));
     public static final Item GIFT_BOX = item("gift_box", new GiftItem(new Item.Settings()));
     public static final Item WAND = item("christmas_wand", new WandItem(new Item.Settings().maxCount(1)));
-    public static final Item COMPASS = item("north_star_compass", new CompassItem(new Item.Settings().maxCount(1)));
+    public static final Item COMPASS = item("north_star_compass", new PoleCompassItem(new Item.Settings().maxCount(1)));
     public static final Item ADVENT = item("advent_calendar", new AdventItem(new Item.Settings().maxCount(1)));
     public static final SoundEvent BELLS = sound("sleigh_bells");
     public static final SoundEvent MAGIC = sound("magic");

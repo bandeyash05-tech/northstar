@@ -16,8 +16,8 @@ import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.world.Heightmap;
 
-public class CompassItem extends Item {
-    public CompassItem(Settings settings) {
+public class PoleCompassItem extends Item {
+    public PoleCompassItem(Settings settings) {
         super(settings);
     }
 
