@@ -22,7 +22,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri imagemagick >/dev/null
           printf '%s\n' onboardAccessibility:false soundCategory_master:0.0 > run/options.txt
-          xvfb-run -a -s "-screen 0 1280x720x24" bash -c './gradlew runClient > client.log 2>&1 & sleep 200; import -window root title.png; pkill -f KnotClient || true'
+          xvfb-run -a -s "-screen 0 1280x720x24" bash -c './gradlew runClient > client.log 2>&1 & sleep 200; import -window root title.png; pkill -f "[K]notClient" || true'
           cat client.log
           grep -q "textures/atlas/blocks" client.log
           ! grep -E "Missing textures|Unable to load model|Exception loading blockstate|Reported exception|Crash Report|No model for layer|Unable to resolve" client.log
