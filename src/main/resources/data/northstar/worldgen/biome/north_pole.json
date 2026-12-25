@@ -1,0 +1,41 @@
+{
+ "has_precipitation": true,
+ "temperature": -0.7,
+ "downfall": 0.8,
+ "effects": {
+  "sky_color": 1780314,
+  "fog_color": 9418968,
+  "water_color": 4020182,
+  "water_fog_color": 329011,
+  "grass_color": 12575712,
+  "foliage_color": 9425088
+ },
+ "spawners": {},
+ "spawn_costs": {},
+ "carvers": {
+  "air": [
+   "minecraft:cave",
+   "minecraft:canyon"
+  ]
+ },
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [
+   "northstar:cabin"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "minecraft:trees_snowy",
+   "northstar:christmas_tree"
+  ],
+  [
+   "minecraft:freeze_top_layer"
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "N",
+  "T",
+  "N"
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:gold_nugget"
+  },
+  "T": {
+   "item": "minecraft:torch"
+  }
+ },
+ "result": {
+  "id": "northstar:christmas_lantern",
+  "count": 1
+ }
+}

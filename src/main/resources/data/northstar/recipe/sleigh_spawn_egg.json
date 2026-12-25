@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "B B",
+  "PPP",
+  "G G"
+ ],
+ "key": {
+  "B": {
+   "item": "northstar:reindeer_treat"
+  },
+  "P": {
+   "item": "minecraft:spruce_planks"
+  },
+  "G": {
+   "item": "minecraft:gold_ingot"
+  }
+ },
+ "result": {
+  "id": "northstar:sleigh_spawn_egg",
+  "count": 1
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AW"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:apple"
+  },
+  "W": {
+   "item": "minecraft:wheat"
+  }
+ },
+ "result": {
+  "id": "northstar:reindeer_treat",
+  "count": 2
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "northstar:block/candy_cane_block"
+  },
+  "axis=x": {
+   "model": "northstar:block/candy_cane_block",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "northstar:block/candy_cane_block",
+   "x": 90
+  }
+ }
+}

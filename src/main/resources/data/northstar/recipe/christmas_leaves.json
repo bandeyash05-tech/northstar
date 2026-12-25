@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "LL",
+  "LB"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:spruce_leaves"
+  },
+  "B": {
+   "item": "minecraft:gold_nugget"
+  }
+ },
+ "result": {
+  "id": "northstar:christmas_leaves",
+  "count": 1
+ }
+}

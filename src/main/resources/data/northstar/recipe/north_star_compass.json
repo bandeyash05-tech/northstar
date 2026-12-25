@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " C ",
+  "CKC",
+  " C "
+ ],
+ "key": {
+  "C": {
+   "item": "northstar:snowflake_crystal"
+  },
+  "K": {
+   "item": "minecraft:compass"
+  }
+ },
+ "result": {
+  "id": "northstar:north_star_compass",
+  "count": 1
+ }
+}

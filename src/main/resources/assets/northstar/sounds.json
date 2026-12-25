@@ -1,0 +1,14 @@
+{
+ "sleigh_bells": {
+  "subtitle": "subtitles.northstar.sleigh_bells",
+  "sounds": [
+   "northstar:sleigh_bells"
+  ]
+ },
+ "magic": {
+  "subtitle": "subtitles.northstar.magic",
+  "sounds": [
+   "northstar:magic"
+  ]
+ }
+}

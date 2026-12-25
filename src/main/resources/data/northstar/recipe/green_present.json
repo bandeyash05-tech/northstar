@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PD",
+  "PP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "D": {
+   "item": "minecraft:green_dye"
+  }
+ },
+ "result": {
+  "id": "northstar:green_present",
+  "count": 1
+ }
+}

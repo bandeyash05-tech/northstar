@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  C",
+  " S ",
+  "S  "
+ ],
+ "key": {
+  "C": {
+   "item": "northstar:snowflake_crystal"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "northstar:christmas_wand",
+  "count": 1
+ }
+}

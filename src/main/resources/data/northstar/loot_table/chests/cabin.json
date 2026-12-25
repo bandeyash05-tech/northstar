@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 5,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "northstar:candy_cane",
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "northstar:gingerbread_man",
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "northstar:snowflake_crystal",
+     "weight": 4
+    },
+    {
+     "type": "minecraft:item",
+     "name": "northstar:reindeer_treat",
+     "weight": 4
+    },
+    {
+     "type": "minecraft:item",
+     "name": "northstar:north_star_compass",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:emerald",
+     "weight": 3
+    }
+   ]
+  }
+ ]
+}

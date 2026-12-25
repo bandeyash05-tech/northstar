@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " W ",
+  "WSW",
+  "W W"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:wheat"
+  },
+  "S": {
+   "item": "minecraft:sugar"
+  }
+ },
+ "result": {
+  "id": "northstar:gingerbread_man",
+  "count": 4
+ }
+}
