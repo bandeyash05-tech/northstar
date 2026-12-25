@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "northstar",
+  "version": "${version}",
+  "name": "NORTHSTAR: The Christmas Expansion",
+  "description": "Let the magic begin.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.northstar.Northstar"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

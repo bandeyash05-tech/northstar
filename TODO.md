@@ -1,0 +1,15 @@
+# TODO
+- [ ] 1 Setup: build and launch
+- [ ] 2 Branding and loading screen
+- [ ] 3 Title menu and settings
+- [ ] 4 Blocks, items, textures
+- [ ] 5 3D models and animations
+- [ ] 6 Snow, weather, VFX
+- [ ] 7 Santa, elves, reindeer
+- [ ] 8 Structures and villages
+- [ ] 9 North Pole dimension
+- [ ] 10 Sleigh and gameplay
+- [ ] 11 Audio and visual effects
+- [ ] 12 Performance
+- [ ] 13 Compatibility testing
+- [ ] 14 Packaging and release
