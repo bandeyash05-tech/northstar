@@ -1,3 +1,3 @@
 # Architecture
-- `dev.northstar.Northstar`: common entry point and registration.
-- Client-only code will go in a separate source set from Phase 2.
+- `Northstar`: entry point. `ModContent`: blocks and items. `item/`, `entity/`, `world/`: behaviour.
+- `client/`: renderers, snow, presets. `SelfTest`: CI server checks.
